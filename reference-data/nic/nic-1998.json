@@ -1,0 +1,17 @@
+{
+  "edition": "NIC-1998",
+  "structureDigits": 5,
+  "coverageStatus": "curated_subset",
+  "sourceId": "MOSPI-NIC-1998",
+  "notes": "Curated baseline subset aligned with MoSPI NIC 1998 / ISIC Rev. 3. Full codebook ingestion is an open research item. Unlisted codes are reported as unverified/no_match, never fabricated.",
+  "entries": [
+    { "code": "01110", "hierarchyLevel": "subclass", "description": "Growing of cereals and other crops n.e.c.", "verificationStatus": "partially_verified", "notes": "Illustrative division 01 (agriculture) reference entry." },
+    { "code": "15110", "hierarchyLevel": "subclass", "description": "Production, processing and preserving of meat and meat products", "verificationStatus": "partially_verified" },
+    { "code": "24230", "hierarchyLevel": "subclass", "description": "Manufacture of pharmaceuticals, medicinal chemicals and botanical products", "verificationStatus": "partially_verified" },
+    { "code": "45200", "hierarchyLevel": "subclass", "description": "Building of complete constructions or parts thereof; civil engineering", "verificationStatus": "partially_verified" },
+    { "code": "51909", "hierarchyLevel": "subclass", "description": "Other wholesale trade n.e.c.", "verificationStatus": "partially_verified" },
+    { "code": "65990", "hierarchyLevel": "subclass", "description": "Other financial intermediation n.e.c.", "verificationStatus": "partially_verified" },
+    { "code": "72200", "hierarchyLevel": "subclass", "description": "Software consultancy and supply", "verificationStatus": "partially_verified" },
+    { "code": "74999", "hierarchyLevel": "subclass", "description": "Other business activities n.e.c. (commonly observed in MCA CIN records)", "verificationStatus": "partially_verified", "notes": "Commonly seen residual category in legacy Indian CIN records; verify exact activity against official NIC 1998/2004/2008 schedules." }
+  ]
+}

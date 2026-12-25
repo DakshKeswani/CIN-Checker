@@ -1,0 +1,14 @@
+{
+  "fromEdition": "NIC-2004",
+  "toEdition": "NIC-2008",
+  "sourceId": "MOSPI-NIC-2008",
+  "coverageStatus": "curated_subset",
+  "mappings": [
+    { "fromCode": "72200", "toCode": "62011", "relationship": "1:n", "verificationStatus": "partially_verified", "notes": "NIC 2008 reorganised computer programming from Division 72 into Division 62 (ISIC Rev. 4 alignment)." },
+    { "fromCode": "72200", "toCode": "62013", "relationship": "1:n", "verificationStatus": "partially_verified", "notes": "Software support and maintenance separated under 62013." },
+    { "fromCode": "24231", "toCode": "21001", "relationship": "m:n", "verificationStatus": "partially_verified", "notes": "Pharmaceutical manufacturing moved from Division 24 (NIC 2004) to Division 21 (NIC 2008)." },
+    { "fromCode": "45201", "toCode": "41001", "relationship": "1:n", "verificationStatus": "partially_verified", "notes": "Building construction moved from Division 45 to Division 41." },
+    { "fromCode": "65993", "toCode": "64990", "relationship": "n:1", "verificationStatus": "partially_verified", "notes": "Financial intermediation moved from Division 65 to Division 64." },
+    { "fromCode": "85110", "toCode": "86100", "relationship": "1:1", "verificationStatus": "partially_verified", "notes": "Hospital activities shifted from Division 85 to Division 86." }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "sourceId": "MCA-CIN-GUIDE",
+    "title": "Ministry of Corporate Affairs (MCA) — Structure of Corporate Identification Number (CIN)",
+    "publisher": "Ministry of Corporate Affairs, Government of India",
+    "url": "https://www.mca.gov.in/",
+    "sourceDate": null,
+    "verificationStatus": "partially_verified",
+    "notes": "MCA defines CIN as a 21-character alphanumeric identifier encoding listing status, 5-digit industry code, 2-letter state/jurisdiction token, 4-digit year of incorporation, 3-letter company classification, and 6-digit ROC serial number. Individual edge-case codes require periodic verification against current MCA circulars."
+  },
+  {
+    "sourceId": "MCA-LLPIN-RULES",
+    "title": "Limited Liability Partnership Act, 2008 & MCA LLPIN Allocation Structure",
+    "publisher": "Ministry of Corporate Affairs, Government of India",
+    "url": "https://www.mca.gov.in/content/mca/global/en/acts-rules/ebooks/acts.html?act=NTk2",
+    "sourceDate": "2008-12-01",
+    "verificationStatus": "partially_verified",
+    "notes": "LLPIN follows the canonical AAA-NNNN structure (3 uppercase ASCII letters, ASCII hyphen, 4 digits; 8 characters total). Does not encode state, industry, incorporation year, or classification. Foreign LLPs use FLLPIN (separate format)."
+  },
+  {
+    "sourceId": "MOSPI-NIC-1998",
+    "title": "National Industrial Classification (All Economic Activities) — 1998",
+    "publisher": "Central Statistical Organisation, MoSPI, Government of India",
+    "url": "https://www.mospi.gov.in/classification/national-industrial-classification",
+    "sourceDate": "1998-01-01",
+    "verificationStatus": "partially_verified",
+    "notes": "Aligned with ISIC Rev. 3 at the 4-digit level. Only representative codes used in curated reference verification are bundled in this version; uningested codes are explicitly marked unverified/no_match."
+  },
+  {
+    "sourceId": "MOSPI-NIC-2004",
+    "title": "National Industrial Classification (All Economic Activities) — 2004",
+    "publisher": "Central Statistical Organisation, MoSPI, Government of India",
+    "url": "https://www.mospi.gov.in/classification/national-industrial-classification",
+    "sourceDate": "2004-01-01",
+    "verificationStatus": "partially_verified",
+    "notes": "Intermediate revision refining service and technology activities relative to NIC 1998. Only representative curated entries are bundled; full official codebook ingestion is tracked as an open data requirement."
+  },
+  {
+    "sourceId": "MOSPI-NIC-2008",
+    "title": "National Industrial Classification (All Economic Activities) — 2008",
+    "publisher": "Central Statistical Organisation, MoSPI, Government of India",
+    "url": "https://www.mospi.gov.in/classification/national-industrial-classification",
+    "sourceDate": "2008-10-01",
+    "verificationStatus": "partially_verified",
+    "notes": "5-digit structure (21 Sections, 88 Divisions, 238 Groups, 403 Classes, 1,304 Sub-classes). Aligned with ISIC Rev. 4. Primary 5-digit reference benchmark for modern Indian CINs."
+  },
+  {
+    "sourceId": "MOSPI-NIC-2025",
+    "title": "National Industrial Classification — 2025 (including Part-III Concordance Tables)",
+    "publisher": "Ministry of Statistics and Programme Implementation (MoSPI), Government of India",
+    "url": "https://nicfinder.mospi.gov.in/",
+    "sourceDate": "2025-01-01",
+    "verificationStatus": "partially_verified",
+    "notes": "6-digit structure (22 Sections, 87 Divisions, 257 Groups, 463 Classes, 1,887 Sub-classes) aligned with ISIC Rev. 5. Official concordance with NIC 2008 is published at the 4-digit class level in Part-III of the NIC 2025 release."
+  },
+  {
+    "sourceId": "GOI-STATES-UTS",
+    "title": "Constitution of India First Schedule & State/UT Reorganisation Acts",
+    "publisher": "Government of India",
+    "url": "https://www.india.gov.in/india-glance/states-india",
+    "sourceDate": "2020-01-26",
+    "verificationStatus": "verified",
+    "notes": "Reflects the 28 States and 8 Union Territories, including Telangana (2014), J&K/Ladakh reorganisation (2019), and merger of Dadra & Nagar Haveli and Daman & Diu (2020)."
+  },
+  {
+    "sourceId": "MCA-ROC-DIR",
+    "title": "MCA Registrar of Companies (ROC) Directory",
+    "publisher": "Ministry of Corporate Affairs, Government of India",
+    "url": "https://www.mca.gov.in/content/mca/global/en/contact-us/roc.html",
+    "sourceDate": null,
+    "verificationStatus": "partially_verified",
+    "notes": "Captures principal ROC offices and their state/UT coverage. District-level splits within multi-ROC states (e.g., Maharashtra, Tamil Nadu) are not encoded in CIN characters 7–8."
+  }
+]

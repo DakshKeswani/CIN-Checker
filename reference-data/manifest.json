@@ -1,0 +1,194 @@
+{
+  "datasetVersion": "1.0.0",
+  "rulesetVersion": "1.0.0",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "files": [
+    {
+      "path": "changelog.json",
+      "recordCount": 1,
+      "sha256": "434ed34095a8cb4505224a997cae96be1577cf56ad1d74422690b9054ee51add",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 0,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "classifications/company-classifications.json",
+      "recordCount": 11,
+      "sha256": "36eb2a3264a2227a7dc15b71b7bde285ff3e7bfe55407c811b78da8162ba7e3d",
+      "verificationSummary": {
+        "verified": 7,
+        "partially_verified": 2,
+        "unverified": 2,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "jurisdictions/cin-jurisdiction-tokens.json",
+      "recordCount": 39,
+      "sha256": "92b80e0edfb70c912d6833968654269fa903d53bf2d5bb83aaf2c419d422b197",
+      "verificationSummary": {
+        "verified": 24,
+        "partially_verified": 14,
+        "unverified": 1,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "jurisdictions/roc-jurisdiction-map.json",
+      "recordCount": 37,
+      "sha256": "e434b7d9733e75925ec9ae00000d788f583112222d72146ced858a43857e60e5",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 0,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "jurisdictions/roc-offices.json",
+      "recordCount": 25,
+      "sha256": "4151777e7578ab48825e964e3afe6e018c22e8e5063088568081b5254823079c",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 25,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "jurisdictions/states-uts.json",
+      "recordCount": 36,
+      "sha256": "06584e7da838cb259ce0166e1e48d99c99f20f1668a53943282c08f8806f4555",
+      "verificationSummary": {
+        "verified": 36,
+        "partially_verified": 0,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "nic/concordances/nic-1998-to-2004.json",
+      "recordCount": 3,
+      "sha256": "3a4d4ffca096ce93fcc41383e91128f3f7a11c9e1319c70aeb7b977593188a83",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 3,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "nic/concordances/nic-2004-to-2008.json",
+      "recordCount": 6,
+      "sha256": "95960036bfc03bd3d2a114a6b8153dc9d909c14c460e46ca3ac420a106babb13",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 6,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "nic/concordances/nic-2008-to-2025.json",
+      "recordCount": 4,
+      "sha256": "b081025a5a393f6a9d1dfcb5d6a6ea2468b37366c7d51d0cf5bc697897c0a19d",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 0,
+        "unverified": 4,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "nic/nic-1998.json",
+      "recordCount": 8,
+      "sha256": "5bb82d9d3fd7543c5fa01bb0e2e3c35ed706f1ed473603554387e17cacd53896",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 8,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "nic/nic-2004.json",
+      "recordCount": 8,
+      "sha256": "91970e150abbf509bd62979984c2ddd41417ba974f8b6cdaeea12a2e92478685",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 8,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "nic/nic-2008.json",
+      "recordCount": 8,
+      "sha256": "fe71a42355d96766f699ca7fdec72a0c099111c2299dbb79d9f1bdc8cbac50b4",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 8,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "nic/nic-2025.json",
+      "recordCount": 4,
+      "sha256": "a3197536ebd2dd5b65edfbf422c2ef7dd782625353bff04591c2e2716d362065",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 0,
+        "unverified": 4,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "rules/cin-rules.json",
+      "recordCount": 1,
+      "sha256": "2872f3f0c206617378ca2a685e5348057fed6577bb102911a6dfea5bc87325f2",
+      "verificationSummary": {
+        "verified": 2,
+        "partially_verified": 0,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "rules/llpin-rules.json",
+      "recordCount": 1,
+      "sha256": "e7195a7b397acafebd55ec27cbccbce0686c179df0d5fb9ecfaaf6aff993fee6",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 1,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "source-register.json",
+      "recordCount": 8,
+      "sha256": "916ffbb2278f594ae71d1655defb47828316cb43d5c40035d42eb3cbeef18cef",
+      "verificationSummary": {
+        "verified": 1,
+        "partially_verified": 7,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "verification-log.json",
+      "recordCount": 4,
+      "sha256": "383ead7cb05f9695d0eec811ce9f243b060737c80b9ee88fb3dc3770df8f5803",
+      "verificationSummary": {
+        "verified": 0,
+        "partially_verified": 0,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    }
+  ]
+}

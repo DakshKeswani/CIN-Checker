@@ -1,0 +1,13 @@
+{
+  "edition": "NIC-2025",
+  "structureDigits": 6,
+  "coverageStatus": "curated_subset",
+  "sourceId": "MOSPI-NIC-2025",
+  "notes": "MoSPI NIC 2025 uses a 6-digit structure (22 Sections, 87 Divisions, 257 Groups, 463 Classes, 1,887 Sub-classes), aligned with ISIC Rev. 5. Official concordance with NIC 2008 is published at the 4-digit class level in Part-III. CINs embed only 5 digits, so direct 5-digit lookup against NIC 2025 is structurally incompatible without concordance.",
+  "entries": [
+    { "code": "6211", "hierarchyLevel": "class", "description": "Computer programming activities (illustrative 4-digit NIC 2025 class — verify exact subclass via MoSPI NIC Finder)", "verificationStatus": "unverified", "notes": "Placeholder class reference pending full ingestion of MoSPI NIC 2025 Part-III concordance PDF." },
+    { "code": "6499", "hierarchyLevel": "class", "description": "Other financial service activities, except insurance and pension funding activities, n.e.c. (verify exact mapping via MoSPI NIC Finder)", "verificationStatus": "unverified" },
+    { "code": "7020", "hierarchyLevel": "class", "description": "Business and other management consultancy activities (verify exact mapping via MoSPI NIC Finder)", "verificationStatus": "unverified" },
+    { "code": "8610", "hierarchyLevel": "class", "description": "Hospital activities (verify exact mapping via MoSPI NIC Finder)", "verificationStatus": "unverified" }
+  ]
+}

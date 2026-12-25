@@ -1,0 +1,17 @@
+{
+  "edition": "NIC-2004",
+  "structureDigits": 5,
+  "coverageStatus": "curated_subset",
+  "sourceId": "MOSPI-NIC-2004",
+  "notes": "Curated baseline subset of MoSPI NIC 2004. Full codebook ingestion is an open research item. Unlisted codes are reported as unverified/no_match.",
+  "entries": [
+    { "code": "01111", "hierarchyLevel": "subclass", "description": "Growing of food grain crops", "verificationStatus": "partially_verified" },
+    { "code": "24231", "hierarchyLevel": "subclass", "description": "Manufacture of allopathic pharmaceutical preparations", "verificationStatus": "partially_verified" },
+    { "code": "45201", "hierarchyLevel": "subclass", "description": "Construction of buildings carried out on own account basis or on a fee or contract basis", "verificationStatus": "partially_verified" },
+    { "code": "65993", "hierarchyLevel": "subclass", "description": "Investment activities / financial intermediation n.e.c.", "verificationStatus": "partially_verified" },
+    { "code": "72200", "hierarchyLevel": "subclass", "description": "Software publishing, consultancy and supply", "verificationStatus": "partially_verified" },
+    { "code": "72900", "hierarchyLevel": "subclass", "description": "Other computer related activities", "verificationStatus": "partially_verified" },
+    { "code": "74999", "hierarchyLevel": "subclass", "description": "Other business activities n.e.c.", "verificationStatus": "partially_verified", "notes": "Residual code under division 74 (Other business activities)." },
+    { "code": "85110", "hierarchyLevel": "subclass", "description": "Hospital activities", "verificationStatus": "partially_verified" }
+  ]
+}

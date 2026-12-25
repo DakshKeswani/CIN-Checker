@@ -1,0 +1,34 @@
+[
+  {
+    "logId": "VL-0001",
+    "date": "2026-12-26T00:00:00Z",
+    "scope": "rules/cin-rules.json",
+    "status": "partially_verified",
+    "summary": "Verified 21-character CIN structure and 6-part component layout; edge-case company classification codes remain flagged.",
+    "sourceId": "MCA-CIN-GUIDE"
+  },
+  {
+    "logId": "VL-0002",
+    "date": "2026-12-26T00:00:00Z",
+    "scope": "rules/llpin-rules.json",
+    "status": "partially_verified",
+    "summary": "Verified AAA-NNNN pattern (8 chars including ASCII hyphen). Leading letter allocation boundaries remain open for primary circular verification.",
+    "sourceId": "MCA-LLPIN-RULES"
+  },
+  {
+    "logId": "VL-0003",
+    "date": "2026-12-26T00:00:00Z",
+    "scope": "jurisdictions/states-uts.json",
+    "status": "verified",
+    "summary": "Verified all 28 States and 8 Union Territories post-2020 UT merger.",
+    "sourceId": "GOI-STATES-UTS"
+  },
+  {
+    "logId": "VL-0004",
+    "date": "2026-12-26T00:00:00Z",
+    "scope": "nic/*",
+    "status": "partially_verified",
+    "summary": "Documented NIC 2025 6-digit structure vs. CIN 5-digit embedded code. Full MoSPI codebook ingestion pending; curated subsets bundled transparently.",
+    "sourceId": "MOSPI-NIC-2025"
+  }
+]

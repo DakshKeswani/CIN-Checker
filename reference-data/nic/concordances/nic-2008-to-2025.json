@@ -1,0 +1,13 @@
+{
+  "fromEdition": "NIC-2008",
+  "toEdition": "NIC-2025",
+  "concordanceLevel": "4-digit class",
+  "sourceId": "MOSPI-NIC-2025",
+  "coverageStatus": "curated_subset",
+  "mappings": [
+    { "fromCode": "6201", "toCode": "6211", "relationship": "partial", "verificationStatus": "unverified", "notes": "Illustrative link only — confirm exact 4-digit Part-III concordance entry against official MoSPI NIC 2025 publication." },
+    { "fromCode": "6499", "toCode": "6499", "relationship": "partial", "verificationStatus": "unverified", "notes": "Confirm exact split/retention in MoSPI NIC 2025 Part-III concordance table." },
+    { "fromCode": "7020", "toCode": "7020", "relationship": "partial", "verificationStatus": "unverified", "notes": "Confirm exact split/retention in MoSPI NIC 2025 Part-III concordance table." },
+    { "fromCode": "8610", "toCode": "8610", "relationship": "partial", "verificationStatus": "unverified", "notes": "Confirm exact split/retention in MoSPI NIC 2025 Part-III concordance table." }
+  ]
+}

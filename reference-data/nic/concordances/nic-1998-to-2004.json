@@ -1,0 +1,11 @@
+{
+  "fromEdition": "NIC-1998",
+  "toEdition": "NIC-2004",
+  "sourceId": "MOSPI-NIC-2004",
+  "coverageStatus": "curated_subset",
+  "mappings": [
+    { "fromCode": "72200", "toCode": "72200", "relationship": "1:n", "verificationStatus": "partially_verified", "notes": "NIC 2004 expanded software publishing, consultancy and supply." },
+    { "fromCode": "74999", "toCode": "74999", "relationship": "partial", "verificationStatus": "partially_verified", "notes": "Residual code label persisted but scope shifted across revisions." },
+    { "fromCode": "24230", "toCode": "24231", "relationship": "1:n", "verificationStatus": "partially_verified", "notes": "Pharmaceuticals split into finer sub-classes in NIC 2004." }
+  ]
+}

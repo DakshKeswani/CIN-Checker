@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "identifierType": "CIN",
+  "canonicalLength": 21,
+  "canonicalPattern": "^[LU][0-9]{5}[A-Z]{2}[0-9]{4}[A-Z]{3}[0-9]{6}$",
+  "minIncorporationYear": 1857,
+  "maxFutureYearBuffer": 0,
+  "listingStatuses": {
+    "L": {
+      "label": "Listed Company",
+      "description": "Company listed on a recognised Indian stock exchange.",
+      "provenance": {
+        "sourceId": "MCA-CIN-GUIDE",
+        "sourceDate": null,
+        "verificationStatus": "verified",
+        "verifiedBy": "reference-curation",
+        "verifiedAt": "2026-12-26T00:00:00Z"
+      }
+    },
+    "U": {
+      "label": "Unlisted Company",
+      "description": "Company not listed on a recognised Indian stock exchange.",
+      "provenance": {
+        "sourceId": "MCA-CIN-GUIDE",
+        "sourceDate": null,
+        "verificationStatus": "verified",
+        "verifiedBy": "reference-curation",
+        "verifiedAt": "2026-12-26T00:00:00Z"
+      }
+    }
+  },
+  "components": [
+    { "key": "listingStatus", "label": "Listing Status", "startIndex": 0, "endIndex": 1, "pattern": "^[LU]$" },
+    { "key": "industryCode", "label": "Industry / Activity Code", "startIndex": 1, "endIndex": 6, "pattern": "^[0-9]{5}$" },
+    { "key": "jurisdictionToken", "label": "State / Jurisdiction Token", "startIndex": 6, "endIndex": 8, "pattern": "^[A-Z]{2}$" },
+    { "key": "incorporationYear", "label": "Incorporation Year", "startIndex": 8, "endIndex": 12, "pattern": "^[0-9]{4}$" },
+    { "key": "companyClassification", "label": "Company Classification", "startIndex": 12, "endIndex": 15, "pattern": "^[A-Z]{3}$" },
+    { "key": "registrationNumber", "label": "ROC Registration Number", "startIndex": 15, "endIndex": 21, "pattern": "^[0-9]{6}$" }
+  ],
+  "notes": "CIN characters 2–6 hold a 5-digit NIC-derived industry code and must not be confused with the separate MCA report field labelled Activity Code. Foreign companies use FCIN (different prefix/structure) and must not be interpreted as CIN."
+}

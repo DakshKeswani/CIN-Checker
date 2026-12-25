@@ -1,0 +1,12 @@
+[
+  {
+    "version": "1.0.0",
+    "date": "2026-12-26",
+    "author": "reference-curation",
+    "changes": [
+      "Initial versioned reference-data bundle with CIN/LLPIN structural rules, company classifications, States/UTs (28+8), CIN jurisdiction tokens, separate ROC offices and relationship table.",
+      "Added curated baseline subsets for NIC 1998, NIC 2004, NIC 2008, and NIC 2025 with explicit concordance coverage boundaries and unverified flags.",
+      "Added SHA-256 integrity manifest generation script."
+    ]
+  }
+]

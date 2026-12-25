@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "identifierType": "LLPIN",
+  "canonicalLength": 8,
+  "canonicalPattern": "^[A-Z]{3}-[0-9]{4}$",
+  "components": [
+    { "key": "prefix", "label": "Alphabetic Prefix", "startIndex": 0, "endIndex": 3, "pattern": "^[A-Z]{3}$" },
+    { "key": "separator", "label": "Separator Hyphen", "startIndex": 3, "endIndex": 4, "pattern": "^-$" },
+    { "key": "sequence", "label": "Numeric Sequence", "startIndex": 4, "endIndex": 8, "pattern": "^[0-9]{4}$" }
+  ],
+  "undecodableAttributes": [
+    "State or Union Territory jurisdiction",
+    "Registrar of Companies (ROC) office",
+    "Industry or economic activity (NIC)",
+    "Year of incorporation",
+    "Company ownership / legal classification"
+  ],
+  "provenance": {
+    "sourceId": "MCA-LLPIN-RULES",
+    "sourceDate": "2008-12-01",
+    "verificationStatus": "partially_verified",
+    "verifiedBy": "reference-curation",
+    "verifiedAt": "2026-12-26T00:00:00Z",
+    "notes": "Length is 8 characters including the ASCII hyphen separator (AAA-NNNN). Foreign LLPs use FLLPIN and are intentionally excluded from valid LLPIN matches."
+  }
+}

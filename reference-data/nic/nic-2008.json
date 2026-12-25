@@ -1,0 +1,17 @@
+{
+  "edition": "NIC-2008",
+  "structureDigits": 5,
+  "coverageStatus": "curated_subset",
+  "sourceId": "MOSPI-NIC-2008",
+  "notes": "Curated baseline subset of MoSPI NIC 2008 (5-digit structure: 21 Sections, 88 Divisions, 238 Groups, 403 Classes, 1,304 Sub-classes). Full codebook ingestion is an open research item.",
+  "entries": [
+    { "code": "01110", "hierarchyLevel": "subclass", "description": "Growing of cereals (except rice), leguminous crops and oil seeds", "verificationStatus": "partially_verified" },
+    { "code": "21001", "hierarchyLevel": "subclass", "description": "Manufacture of medicinal substances used in the manufacture of pharmaceuticals", "verificationStatus": "partially_verified" },
+    { "code": "41001", "hierarchyLevel": "subclass", "description": "Construction of buildings carried out on own-account basis or on a fee or contract basis", "verificationStatus": "partially_verified" },
+    { "code": "62011", "hierarchyLevel": "subclass", "description": "Writing, modifying, testing of computer program to meet the needs of a particular client", "verificationStatus": "partially_verified" },
+    { "code": "62013", "hierarchyLevel": "subclass", "description": "Providing software support and maintenance to the clients", "verificationStatus": "partially_verified" },
+    { "code": "64990", "hierarchyLevel": "subclass", "description": "Other financial service activities, except insurance and pension funding activities, n.e.c.", "verificationStatus": "partially_verified" },
+    { "code": "70200", "hierarchyLevel": "subclass", "description": "Management consultancy activities", "verificationStatus": "partially_verified" },
+    { "code": "86100", "hierarchyLevel": "subclass", "description": "Hospital activities", "verificationStatus": "partially_verified" }
+  ]
+}
