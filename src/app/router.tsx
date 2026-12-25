@@ -8,23 +8,18 @@ import { ResultsPage } from '@/features/results/ResultsPage';
 import { ExplorerPage } from '@/features/explorer/ExplorerPage';
 import { MethodologyPage } from '@/features/methodology/MethodologyPage';
 
-export const router = createBrowserRouter(
-  [
-    {
-      path: '/',
-      element: <AppShell />,
-      children: [
-        { index: true, element: <LandingPage /> },
-        { path: 'input', element: <InputPage /> },
-        { path: 'import', element: <ImportPage /> },
-        { path: 'processing', element: <ProcessingPage /> },
-        { path: 'results', element: <ResultsPage /> },
-        { path: 'explorer', element: <ExplorerPage /> },
-        { path: 'methodology', element: <MethodologyPage /> },
-      ],
-    },
-  ],
+export const router = createBrowserRouter([
   {
-    basename: import.meta.env.BASE_URL,
+    path: '/',
+    element: <AppShell />,
+    children: [
+      { index: true, element: <LandingPage /> },
+      { path: 'input', element: <InputPage /> },
+      { path: 'import', element: <ImportPage /> },
+      { path: 'processing', element: <ProcessingPage /> },
+      { path: 'results', element: <ResultsPage /> },
+      { path: 'explorer', element: <ExplorerPage /> },
+      { path: 'methodology', element: <MethodologyPage /> },
+    ],
   },
-);
+]);
