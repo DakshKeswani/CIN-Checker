@@ -7,6 +7,7 @@ import {
   JURISDICTION_TOKENS_LIST,
   LLPIN_RULES,
   NIC_DATASETS,
+  RD_OFFICES_LIST,
   REFERENCE_MANIFEST,
   ROC_OFFICES_LIST,
   RULESET_VERSION,
@@ -134,27 +135,88 @@ export function MethodologyPage() {
           </div>
         </Tabs.Content>
 
-        <Tabs.Content value="jurisdictions" className="glass-surface rounded-2xl p-6 space-y-4">
-          <h2 className="text-lg font-semibold">CIN Jurisdiction Tokens vs. ROC Offices</h2>
-          <p className="text-sm text-[var(--text-secondary)]">
-            CIN characters 7–8 store a 2-letter jurisdiction token — <strong>not</strong> a unique
-            ROC office code. States like Maharashtra (<code>MH</code>) and Tamil Nadu (
-            <code>TN</code>) contain multiple ROC offices. Legacy tokens (<code>OR</code>/
-            <code>OD</code>, <code>TG</code>/<code>TS</code>, <code>DN</code>/<code>DD</code>) are
-            tracked separately with warnings.
-          </p>
-          <div className="grid gap-3 sm:grid-cols-2">
+        <Tabs.Content value="jurisdictions" className="glass-surface rounded-2xl p-6 space-y-6">
+          <div className="space-y-2">
+            <h2 className="text-lg font-semibold">CIN Jurisdiction Tokens vs. ROC Office Codes</h2>
+            <p className="text-sm text-[var(--text-secondary)]">
+              CIN characters 7–8 store a 2-letter jurisdiction token — <strong>not</strong> a unique
+              ROC office code. States like Maharashtra (<code>MH</code>), Delhi (<code>DL</code>),
+              Uttar Pradesh (<code>UP</code>), West Bengal (<code>WB</code>), and Tamil Nadu (
+              <code>TN</code>) span multiple ROC offices. Codes also collide semantically across
+              systems: <code>DD</code> is a legacy CIN token for Daman &amp; Diu but the ROC office
+              code for Uttarakhand; <code>CT</code> is a CIN token for Chhattisgarh but the ROC
+              office code for Cuttack (Odisha).
+            </p>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-3">
             <div className="rounded-xl border border-[var(--border-subtle)] p-4 text-xs space-y-1">
-              <div className="font-semibold">Bundled CIN Jurisdiction Tokens</div>
+              <div className="font-semibold">CIN Jurisdiction Tokens</div>
               <div className="font-mono text-2xl text-[var(--accent)]">
                 {JURISDICTION_TOKENS_LIST.length}
               </div>
-              <p className="text-[var(--text-muted)]">Includes active and legacy/alternate tokens.</p>
+              <p className="text-[var(--text-muted)]">Active and legacy/alternate CIN tokens.</p>
             </div>
             <div className="rounded-xl border border-[var(--border-subtle)] p-4 text-xs space-y-1">
-              <div className="font-semibold">Bundled Principal ROC Offices</div>
+              <div className="font-semibold">ROC Offices</div>
               <div className="font-mono text-2xl text-[var(--accent)]">{ROC_OFFICES_LIST.length}</div>
-              <p className="text-[var(--text-muted)]">Mapped separately via roc-jurisdiction-map.json.</p>
+              <p className="text-[var(--text-muted)]">Mapped via roc-jurisdiction-map.json.</p>
+            </div>
+            <div className="rounded-xl border border-[var(--border-subtle)] p-4 text-xs space-y-1">
+              <div className="font-semibold">Regional Directorates (RD)</div>
+              <div className="font-mono text-2xl text-[var(--accent)]">{RD_OFFICES_LIST.length}</div>
+              <p className="text-[var(--text-muted)]">Mapped via rd-offices.json.</p>
+            </div>
+          </div>
+
+          <div className="space-y-2">
+            <h3 className="text-base font-semibold">ROC Offices ({ROC_OFFICES_LIST.length})</h3>
+            <div className="overflow-x-auto rounded-xl border border-[var(--border-subtle)]">
+              <table className="w-full text-left text-xs">
+                <thead className="bg-[var(--bg-input)] text-[var(--text-muted)]">
+                  <tr>
+                    <th className="px-3 py-2">RoC Code</th>
+                    <th className="px-3 py-2">RoC Office</th>
+                    <th className="px-3 py-2">RD</th>
+                    <th className="px-3 py-2">State / UT / Districts</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[var(--border-subtle)]">
+                  {ROC_OFFICES_LIST.map((r) => (
+                    <tr key={r.rocCode}>
+                      <td className="px-3 py-2 font-mono font-semibold">{r.rocCode}</td>
+                      <td className="px-3 py-2 whitespace-nowrap">{r.name}</td>
+                      <td className="px-3 py-2 font-mono text-[11px] text-[var(--text-muted)]">{r.rdCode ?? '—'}</td>
+                      <td className="px-3 py-2 text-[var(--text-secondary)]">{r.districts ?? r.city}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="space-y-2">
+            <h3 className="text-base font-semibold">Regional Directorates ({RD_OFFICES_LIST.length})</h3>
+            <div className="overflow-x-auto rounded-xl border border-[var(--border-subtle)]">
+              <table className="w-full text-left text-xs">
+                <thead className="bg-[var(--bg-input)] text-[var(--text-muted)]">
+                  <tr>
+                    <th className="px-3 py-2">Region</th>
+                    <th className="px-3 py-2">Location</th>
+                    <th className="px-3 py-2">ROC Codes</th>
+                    <th className="px-3 py-2">Email</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[var(--border-subtle)]">
+                  {RD_OFFICES_LIST.map((rd) => (
+                    <tr key={rd.rdCode}>
+                      <td className="px-3 py-2 font-medium">{rd.region}</td>
+                      <td className="px-3 py-2 whitespace-nowrap">{rd.location}</td>
+                      <td className="px-3 py-2 font-mono">{rd.rocCodes.join(', ')}</td>
+                      <td className="px-3 py-2 font-mono text-[11px] text-[var(--text-muted)]">{rd.email}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
         </Tabs.Content>
@@ -222,7 +284,7 @@ export function MethodologyPage() {
               <li>Does <strong>not</strong> perform live MCA registry lookup or verify active company status.</li>
               <li>Full official MoSPI NIC 1998/2004/2008/2025 codebooks are not yet ingested; curated baseline subsets are bundled and clearly marked.</li>
               <li>District-to-ROC splits within multi-ROC states (e.g., MH, TN) cannot be inferred from a CIN alone.</li>
-              <li>Edge/legacy classification codes (<code>GAP</code>, <code>FLC</code>) and Ladakh token (<code>LA</code>) remain flagged as <code>unverified</code> pending primary MCA circular review.</li>
+              <li>Edge/legacy classification codes (<code>FLC</code>, <code>GAP</code>, <code>GAT</code>) remain flagged as <code>unverified</code> pending primary MCA circular review.</li>
             </ul>
           </div>
 

@@ -1,9 +1,23 @@
 [
   {
-    "code": "PTC",
-    "label": "Private Limited Company",
-    "description": "Company limited by shares or guarantee with restrictions on share transfer (private company).",
-    "category": "private",
+    "code": "FLC",
+    "label": "Financial Lease Company (Public Limited)",
+    "description": "Public financial leasing company",
+    "category": "other",
+    "provenance": {
+      "sourceId": "MCA-CIN-GUIDE",
+      "sourceDate": null,
+      "verificationStatus": "unverified",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "notes": "Aligned with user-provided reference list. Marked unverified pending primary MCA circular confirmation."
+    }
+  },
+  {
+    "code": "FTC",
+    "label": "Subsidiary of a Foreign Company",
+    "description": "Incorporated as a private limited company in India",
+    "category": "foreign_subsidiary",
     "provenance": {
       "sourceId": "MCA-CIN-GUIDE",
       "sourceDate": null,
@@ -13,10 +27,51 @@
     }
   },
   {
-    "code": "PLC",
-    "label": "Public Limited Company",
-    "description": "Public company incorporated under the Companies Act (may be listed or unlisted).",
-    "category": "public",
+    "code": "GAP",
+    "label": "General Association Public",
+    "description": "Public company limited by guarantee and association",
+    "category": "other",
+    "provenance": {
+      "sourceId": "MCA-CIN-GUIDE",
+      "sourceDate": null,
+      "verificationStatus": "unverified",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "notes": "Aligned with user-provided reference list. Marked unverified pending primary MCA circular confirmation."
+    }
+  },
+  {
+    "code": "GAT",
+    "label": "General Association Private",
+    "description": "Private company limited by guarantee and association",
+    "category": "other",
+    "provenance": {
+      "sourceId": "MCA-CIN-GUIDE",
+      "sourceDate": null,
+      "verificationStatus": "unverified",
+      "verifiedBy": null,
+      "verifiedAt": null,
+      "notes": "Added to match user-provided reference list. Marked unverified pending primary MCA circular confirmation."
+    }
+  },
+  {
+    "code": "GOI",
+    "label": "Government of India Company",
+    "description": "Owned by the Central Government",
+    "category": "government",
+    "provenance": {
+      "sourceId": "MCA-CIN-GUIDE",
+      "sourceDate": null,
+      "verificationStatus": "verified",
+      "verifiedBy": "reference-curation",
+      "verifiedAt": "2026-12-26T00:00:00Z"
+    }
+  },
+  {
+    "code": "NPL",
+    "label": "Not-for-Profit License Company",
+    "description": "Section 8 charitable body (formerly Section 25)",
+    "category": "non_profit",
     "provenance": {
       "sourceId": "MCA-CIN-GUIDE",
       "sourceDate": null,
@@ -28,7 +83,7 @@
   {
     "code": "OPC",
     "label": "One Person Company",
-    "description": "Private company having only one individual member/shareholder (introduced by Companies Act, 2013).",
+    "description": "Single-member private company",
     "category": "opc",
     "minYearHint": 2014,
     "provenance": {
@@ -41,10 +96,10 @@
     }
   },
   {
-    "code": "FTC",
-    "label": "Subsidiary of Foreign Company",
-    "description": "Company incorporated in India that is a subsidiary of a company incorporated outside India.",
-    "category": "foreign_subsidiary",
+    "code": "PLC",
+    "label": "Public Limited Company",
+    "description": "Public company limited by shares",
+    "category": "public",
     "provenance": {
       "sourceId": "MCA-CIN-GUIDE",
       "sourceDate": null,
@@ -54,10 +109,10 @@
     }
   },
   {
-    "code": "GOI",
-    "label": "Union Government Company",
-    "description": "Government company owned or controlled by the Central Government of India.",
-    "category": "government",
+    "code": "PTC",
+    "label": "Private Limited Company",
+    "description": "Private company limited by shares",
+    "category": "private",
     "provenance": {
       "sourceId": "MCA-CIN-GUIDE",
       "sourceDate": null,
@@ -69,7 +124,7 @@
   {
     "code": "SGC",
     "label": "State Government Company",
-    "description": "Government company owned or controlled by one or more State Governments.",
+    "description": "Owned by a State Government",
     "category": "government",
     "provenance": {
       "sourceId": "MCA-CIN-GUIDE",
@@ -80,22 +135,9 @@
     }
   },
   {
-    "code": "NPL",
-    "label": "Not-for-Profit / Section 8 Company",
-    "description": "Company licensed under Section 8 (formerly Section 25) for charitable or non-profit objects.",
-    "category": "non_profit",
-    "provenance": {
-      "sourceId": "MCA-CIN-GUIDE",
-      "sourceDate": null,
-      "verificationStatus": "verified",
-      "verifiedBy": "reference-curation",
-      "verifiedAt": "2026-12-26T00:00:00Z"
-    }
-  },
-  {
     "code": "ULL",
-    "label": "Public Unlimited Company",
-    "description": "Public company registered with unlimited liability of its members.",
+    "label": "Public Limited Company with Unlimited Liability",
+    "description": "Public unlimited company",
     "category": "unlimited",
     "provenance": {
       "sourceId": "MCA-CIN-GUIDE",
@@ -108,8 +150,8 @@
   },
   {
     "code": "ULT",
-    "label": "Private Unlimited Company",
-    "description": "Private company registered with unlimited liability of its members.",
+    "label": "Private Company with Unlimited Liability",
+    "description": "Private unlimited company",
     "category": "unlimited",
     "provenance": {
       "sourceId": "MCA-CIN-GUIDE",
@@ -118,34 +160,6 @@
       "verifiedBy": "reference-curation",
       "verifiedAt": "2026-12-26T00:00:00Z",
       "notes": "Confirm exact current MCA usage across legacy vs. SPICe+ allotments."
-    }
-  },
-  {
-    "code": "GAP",
-    "label": "General Association Not for Profit (Legacy/Guarantee)",
-    "description": "Reported in older MCA datasets for certain associations not for profit; verify against official MCA master-data circulars.",
-    "category": "other",
-    "provenance": {
-      "sourceId": "MCA-CIN-GUIDE",
-      "sourceDate": null,
-      "verificationStatus": "unverified",
-      "verifiedBy": null,
-      "verifiedAt": null,
-      "notes": "Included strictly for transparency; flagged as unverified pending direct MCA circular confirmation."
-    }
-  },
-  {
-    "code": "FLC",
-    "label": "Financial Lease Company (Unverified/Legacy)",
-    "description": "Occasionally cited in secondary listings; not confirmed in current authoritative MCA CIN specification.",
-    "category": "other",
-    "provenance": {
-      "sourceId": "MCA-CIN-GUIDE",
-      "sourceDate": null,
-      "verificationStatus": "unverified",
-      "verifiedBy": null,
-      "verifiedAt": null,
-      "notes": "Marked unverified — do not treat as authoritative without primary MCA documentation."
     }
   }
 ]

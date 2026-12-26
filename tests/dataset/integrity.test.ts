@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import {
   CLASSIFICATIONS_LIST,
   JURISDICTION_TOKENS_LIST,
+  RD_OFFICES_LIST,
   REFERENCE_MANIFEST,
   ROC_JURISDICTION_MAP,
   ROC_OFFICES_LIST,
@@ -33,6 +34,31 @@ describe('Reference Data Repository Integrity', () => {
 
     expect(STATES_UTS_LIST.filter((s) => s.kind === 'state')).toHaveLength(28);
     expect(STATES_UTS_LIST.filter((s) => s.kind === 'union_territory')).toHaveLength(8);
+    expect(JURISDICTION_TOKENS_LIST).toHaveLength(47);
+    const expectedTokens = [
+      'AN', 'AP', 'AR', 'AS', 'BR', 'CH', 'CT', 'DN', 'DD', 'DL', 'GA', 'GJ', 'HR', 'HP', 'JK',
+      'JH', 'KA', 'KL', 'LH', 'LD', 'MP', 'MH', 'MN', 'ML', 'MZ', 'NL', 'OD', 'PY', 'PB', 'RJ',
+      'SK', 'TN', 'TS', 'TR', 'UP', 'UT', 'WB',
+      'DC', 'MR', 'ME', 'PN', 'TZ', 'UW', 'WR', 'OR', 'TG', 'UR',
+    ];
+    const actualTokens = new Set(JURISDICTION_TOKENS_LIST.map((t) => t.token));
+    for (const tok of expectedTokens) {
+      expect(actualTokens.has(tok), `Missing required CIN token ${tok}`).toBe(true);
+    }
+    expect(ROC_OFFICES_LIST).toHaveLength(31);
+    expect(RD_OFFICES_LIST).toHaveLength(10);
+
+    const rdCodes = new Set(RD_OFFICES_LIST.map((r) => r.rdCode));
+    for (const roc of ROC_OFFICES_LIST) {
+      if (roc.rdCode) {
+        expect(rdCodes.has(roc.rdCode), `Unknown rdCode ${roc.rdCode} on ROC ${roc.rocCode}`).toBe(true);
+      }
+    }
+    for (const rd of RD_OFFICES_LIST) {
+      for (const code of rd.rocCodes) {
+        expect(rocCodes.has(code), `Unknown rocCode ${code} on RD ${rd.rdCode}`).toBe(true);
+      }
+    }
 
     for (const token of JURISDICTION_TOKENS_LIST) {
       expect(stateIds.has(token.stateUtId), `Unknown stateUtId on token ${token.token}`).toBe(true);

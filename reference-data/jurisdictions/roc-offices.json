@@ -1,27 +1,290 @@
 [
-  { "rocCode": "ROC-MUMBAI", "name": "ROC Mumbai", "city": "Mumbai", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-PUNE", "name": "ROC Pune", "city": "Pune", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-DELHI", "name": "ROC Delhi", "city": "New Delhi", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-BANGALORE", "name": "ROC Bangalore", "city": "Bengaluru", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-CHENNAI", "name": "ROC Chennai", "city": "Chennai", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-COIMBATORE", "name": "ROC Coimbatore", "city": "Coimbatore", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-KOLKATA", "name": "ROC Kolkata", "city": "Kolkata", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-AHMEDABAD", "name": "ROC Ahmedabad", "city": "Ahmedabad", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-HYDERABAD", "name": "ROC Hyderabad", "city": "Hyderabad", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-VIJAYAWADA", "name": "ROC Vijayawada", "city": "Vijayawada", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-JAIPUR", "name": "ROC Jaipur", "city": "Jaipur", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-KANPUR", "name": "ROC Kanpur", "city": "Kanpur", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-CHANDIGARH", "name": "ROC Chandigarh", "city": "Chandigarh", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-CUTTACK", "name": "ROC Cuttack", "city": "Cuttack", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-PATNA", "name": "ROC Patna", "city": "Patna", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-ERNAKULAM", "name": "ROC Ernakulam", "city": "Kochi", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-GWALIOR", "name": "ROC Gwalior", "city": "Gwalior", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-SHILLONG", "name": "ROC Shillong", "city": "Shillong", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-GOA", "name": "ROC Goa", "city": "Panaji", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-PUDUCHERRY", "name": "ROC Puducherry", "city": "Puducherry", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-JAMMU", "name": "ROC Jammu", "city": "Jammu", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-RANCHI", "name": "ROC Ranchi", "city": "Ranchi", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-CHHATTISGARH", "name": "ROC Chhattisgarh", "city": "Bilaspur", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-UTTARAKHAND", "name": "ROC Uttarakhand", "city": "Dehradun", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } },
-  { "rocCode": "ROC-HIMACHAL", "name": "ROC Himachal Pradesh", "city": "Shimla", "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "reference-curation", "verifiedAt": "2026-12-26T00:00:00Z" } }
+  {
+    "rocCode": "DL",
+    "name": "ROC Delhi I",
+    "city": "New Delhi",
+    "rdCode": "RD-NR1",
+    "description": "Registrar of Companies, National Capital Territory of Delhi, South Delhi",
+    "districts": "South Delhi, Southwest Delhi, New Delhi, Southeast Delhi, East Delhi",
+    "contact": "011-26235703",
+    "email": "roc.delhi@mca.gov.in",
+    "address": "4th Floor, IFCI Tower, 61, Nehru Place, New Delhi-110019",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "DC",
+    "name": "ROC Delhi II",
+    "city": "New Delhi",
+    "rdCode": "RD-NR1",
+    "description": "Registrar of Companies, National Capital Territory of Delhi, Central Delhi",
+    "districts": "Central Delhi, West Delhi, North Delhi, Northwest Delhi, Northeast Delhi, Shahdara",
+    "contact": "011-26235703",
+    "email": "roc.delhicentral@mca.gov.in",
+    "address": "4th Floor, IFCI Tower, 61, Nehru Place, New Delhi-110019",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "HR",
+    "name": "ROC Haryana",
+    "city": "Chandigarh",
+    "rdCode": "RD-NR2",
+    "description": "Registrar of Companies, Haryana",
+    "districts": "All districts of Haryana",
+    "contact": "011-26235703",
+    "email": "roc.haryana@mca.gov.in",
+    "address": "3rd Floor, Corporate Bhawan, Plot No.4-B, Sector 27-B, Chandigarh, PIN-160019",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "CH",
+    "name": "ROC Chandigarh",
+    "city": "Chandigarh",
+    "rdCode": "RD-NR2",
+    "districts": "Punjab and Chandigarh",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "UP",
+    "name": "ROC Uttar Pradesh I",
+    "city": "Kanpur",
+    "rdCode": "RD-NR1",
+    "description": "Registrar of Companies, Uttar Pradesh, Kanpur",
+    "districts": "State of Uttar Pradesh excluding districts under ROC Uttar Pradesh II",
+    "contact": "0512-2310443",
+    "email": "roc.kanpur@mca.gov.in",
+    "address": "O/o. ROC, Kanpur, 2nd Floor, Kendriya Bhawan, GPOA Building, Fazalganj, Kanpur-208012",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "UW",
+    "name": "ROC Uttar Pradesh II",
+    "city": "Noida",
+    "rdCode": "RD-NR1",
+    "description": "Registrar of Companies, Uttar Pradesh, Noida",
+    "districts": "Agra, Aligarh, Baghpat, Bulandshahr, Etah, Firozabad, Gautam Buddha Nagar, Ghaziabad, Hapur, Hathras, Kasganj, Mainpuri, Mathura, Meerut, Muzaffarnagar, Saharanpur, Shamli",
+    "contact": "0512-2310443",
+    "email": "roc.noida@mca.gov.in",
+    "address": "O/o. ROC, Noida, 2nd Floor, Kendriya Bhawan, GPOA Building, Fazalganj, Kanpur-208012",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z", "notes": "Verify permanent Noida office street address against latest MCA notice (source sheet lists Kanpur GPOA address)." }
+  },
+  {
+    "rocCode": "DD",
+    "name": "ROC cum OL, Uttarakhand",
+    "city": "Dehradun",
+    "rdCode": "RD-NR2",
+    "districts": "Uttarakhand",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z", "notes": "Important: RoC office code DD refers to Uttarakhand (Dehradun) — do NOT confuse with the legacy CIN jurisdiction token DD (Daman & Diu)." }
+  },
+  {
+    "rocCode": "JK",
+    "name": "ROC cum OL, Jammu",
+    "city": "Jammu",
+    "rdCode": "RD-NR2",
+    "districts": "Jammu and Kashmir",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "SH",
+    "name": "ROC cum OL, Shimla",
+    "city": "Shimla",
+    "rdCode": "RD-NR2",
+    "districts": "Himachal Pradesh",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "WB",
+    "name": "ROC Kolkata I",
+    "city": "Kolkata",
+    "rdCode": "RD-ER",
+    "description": "Registrar of Companies, West Bengal, Kolkata I",
+    "districts": "District of Kolkata",
+    "contact": "033-22877390",
+    "email": "roc.kolkata@mca.gov.in",
+    "address": "Corporate Bhawan, 4th Floor, Plot No.IIIF/16, AA-IIIF Rajarhat, New Town, Akandakeshari, Kolkata-700135",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "WR",
+    "name": "ROC Kolkata II",
+    "city": "Kolkata",
+    "rdCode": "RD-ER",
+    "description": "Registrar of Companies, West Bengal, Kolkata II",
+    "districts": "State of West Bengal except the district of Kolkata",
+    "contact": "033-22877390",
+    "email": "roc.kolkata2@mca.gov.in",
+    "address": "Corporate Bhawan, 3rd Floor, Plot No.IIIF/16, AA-IIIF Rajarhat, New Town, Akandakeshari, Kolkata-700135",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "PT",
+    "name": "ROC cum OL, Patna",
+    "city": "Patna",
+    "rdCode": "RD-ER",
+    "districts": "Bihar",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "CT",
+    "name": "ROC cum OL, Cuttack",
+    "city": "Cuttack",
+    "rdCode": "RD-SER",
+    "districts": "Odisha (Orissa)",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z", "notes": "RoC office code CT refers to Cuttack (Odisha) — do NOT confuse with CIN jurisdiction token CT (Chhattisgarh)." }
+  },
+  {
+    "rocCode": "RN",
+    "name": "ROC cum OL, Ranchi",
+    "city": "Ranchi",
+    "rdCode": "RD-ER",
+    "districts": "Jharkhand",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "GH",
+    "name": "ROC Guwahati",
+    "city": "Guwahati",
+    "rdCode": "RD-NER",
+    "districts": "Assam, Meghalaya, Manipur, Tripura, Mizoram, Nagaland and Arunachal Pradesh",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "CN",
+    "name": "ROC Chennai",
+    "city": "Chennai",
+    "rdCode": "RD-SR",
+    "districts": "Tamil Nadu (except Coimbatore, Dharmapuri, Dindigul, Erode, Krishnagiri, Namakkal, Nilgiris, Salem, Tiruppur) and Andaman and Nicobar Islands",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "CB",
+    "name": "ROC Coimbatore",
+    "city": "Coimbatore",
+    "rdCode": "RD-SR",
+    "districts": "Coimbatore, Dharmapuri, Dindigul, Erode, Krishnagiri, Namakkal, Nilgiris, Salem, Tiruppur districts of Tamil Nadu",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "PC",
+    "name": "ROC Puducherry",
+    "city": "Puducherry",
+    "rdCode": "RD-SR",
+    "districts": "Puducherry",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "EK",
+    "name": "ROC Ernakulam",
+    "city": "Kochi",
+    "rdCode": "RD-SWR",
+    "districts": "Kerala and Lakshadweep",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "HD",
+    "name": "ROC Hyderabad",
+    "city": "Hyderabad",
+    "rdCode": "RD-SER",
+    "districts": "Telangana",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "BL",
+    "name": "ROC Bangalore",
+    "city": "Bengaluru",
+    "rdCode": "RD-SWR",
+    "districts": "Karnataka",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "MH",
+    "name": "ROC Mumbai I",
+    "city": "Mumbai",
+    "rdCode": "RD-WR1",
+    "description": "Registrar of Companies, Maharashtra, Mumbai",
+    "districts": "Mumbai, Mumbai Suburban",
+    "contact": "022-22812627",
+    "email": "roc.mumbai@mca.gov.in",
+    "address": "100, Everest, Marine Drive, Mumbai-400002, Maharashtra",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "MR",
+    "name": "ROC Mumbai II",
+    "city": "Navi Mumbai",
+    "rdCode": "RD-WR2",
+    "description": "Registrar of Companies, Maharashtra, Navi Mumbai",
+    "districts": "Aurangabad, Dhule, Jalgaon, Nandurbar, Nashik, Palghar, Raigad, Thane",
+    "contact": "022-22812627",
+    "email": "roc.navimumbai@mca.gov.in",
+    "address": "100, Everest, Marine Drive, Mumbai-400002, Maharashtra",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "ME",
+    "name": "ROC Nagpur",
+    "city": "Nagpur",
+    "rdCode": "RD-WR2",
+    "description": "Registrar of Companies, Maharashtra, Nagpur",
+    "districts": "Akola, Amravati, Beed, Bhandara, Buldhana, Chandrapur, Gadchiroli, Gondia, Hingoli, Jalna, Latur, Nagpur, Nanded, Osmanabad, Parbhani, Wardha, Washim, Yavatmal",
+    "contact": "022-22812627",
+    "email": "roc.nagpur@mca.gov.in",
+    "address": "New Secretariat Building, 2nd Floor, East Wing, Civil Lines, Nagpur-440001",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "PU",
+    "name": "ROC Pune",
+    "city": "Pune",
+    "rdCode": "RD-WR2",
+    "districts": "Pune, Ahmednagar, Kolhapur, Solapur, Satara, Sangli, Ratnagiri, Sindhudurg districts of Maharashtra",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "GA",
+    "name": "ROC cum OL, Goa",
+    "city": "Panaji",
+    "rdCode": "RD-WR1",
+    "districts": "Goa and Daman and Diu",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "AD",
+    "name": "ROC Ahmedabad",
+    "city": "Ahmedabad",
+    "rdCode": "RD-NWR",
+    "districts": "Gujarat and Dadra and Nagar Haveli",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "GL",
+    "name": "ROC Gwalior",
+    "city": "Gwalior",
+    "rdCode": "RD-NWR",
+    "districts": "Madhya Pradesh",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "BP",
+    "name": "ROC cum OL, Bilaspur",
+    "city": "Bilaspur",
+    "rdCode": "RD-SER",
+    "districts": "Chhattisgarh",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "JP",
+    "name": "ROC cum OL, Jaipur",
+    "city": "Jaipur",
+    "rdCode": "RD-NWR",
+    "districts": "Rajasthan",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rocCode": "VW",
+    "name": "ROC Vijayawada",
+    "city": "Vijayawada",
+    "rdCode": "RD-SER",
+    "districts": "Andhra Pradesh",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  }
 ]

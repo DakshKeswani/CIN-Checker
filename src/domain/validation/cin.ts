@@ -193,7 +193,7 @@ export function validateCin(
         code: 'CIN_MULTI_ROC_STATE',
         severity: 'warning',
         component: 'jurisdictionToken',
-        message: `${stateUt?.name ?? tokenRaw} spans multiple ROC offices (${rocs.map((r) => r.name).join(', ')}). A CIN jurisdiction token cannot uniquely identify which ROC office holds the company.`,
+        message: `${stateUt?.name ?? tokenRaw} spans multiple ROC offices (${rocs.map((r) => `${r.name} [${r.rocCode}]`).join(', ')}). A CIN jurisdiction token cannot uniquely identify which ROC office holds the company.`,
       });
     }
   }
@@ -285,7 +285,7 @@ export function validateCin(
 
   const rocNote =
     rocs.length > 0
-      ? `Associated ROC office(s): ${rocs.map((r) => `${r.name} (${r.scope})`).join(', ')}.`
+      ? `Associated ROC office(s): ${rocs.map((r) => `${r.name} [${r.rocCode}] (${r.scope})`).join(', ')}.`
       : 'No ROC mapping recorded.';
   components.push({
     key: 'jurisdictionToken',

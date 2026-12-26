@@ -9,6 +9,7 @@ import statesUtsJson from '@ref/jurisdictions/states-uts.json';
 import jurisdictionTokensJson from '@ref/jurisdictions/cin-jurisdiction-tokens.json';
 import rocOfficesJson from '@ref/jurisdictions/roc-offices.json';
 import rocJurisdictionMapJson from '@ref/jurisdictions/roc-jurisdiction-map.json';
+import rdOfficesJson from '@ref/jurisdictions/rd-offices.json';
 import nic1998Json from '@ref/nic/nic-1998.json';
 import nic2004Json from '@ref/nic/nic-2004.json';
 import nic2008Json from '@ref/nic/nic-2008.json';
@@ -57,6 +58,23 @@ export interface RocOfficeEntry {
   rocCode: string;
   name: string;
   city: string;
+  rdCode?: string;
+  description?: string;
+  districts?: string;
+  contact?: string;
+  email?: string;
+  address?: string;
+  provenance: ProvenanceRecord;
+}
+
+export interface RdOfficeEntry {
+  rdCode: string;
+  region: string;
+  location: string;
+  rocCodes: string[];
+  contact: string | null;
+  email: string;
+  address: string | null;
   provenance: ProvenanceRecord;
 }
 
@@ -115,6 +133,7 @@ export const STATES_UTS_LIST = statesUtsJson as StateUtEntry[];
 export const JURISDICTION_TOKENS_LIST = jurisdictionTokensJson as JurisdictionTokenEntry[];
 export const ROC_OFFICES_LIST = rocOfficesJson as RocOfficeEntry[];
 export const ROC_JURISDICTION_MAP = rocJurisdictionMapJson as RocJurisdictionLink[];
+export const RD_OFFICES_LIST = rdOfficesJson as RdOfficeEntry[];
 
 export const NIC_DATASETS: Record<NicEdition, NicDataset> = {
   'NIC-1998': nic1998Json as NicDataset,
@@ -143,6 +162,10 @@ export const jurisdictionTokenMap = new Map<string, JurisdictionTokenEntry>(
 
 export const rocOfficeMap = new Map<string, RocOfficeEntry>(
   ROC_OFFICES_LIST.map((r) => [r.rocCode, r]),
+);
+
+export const rdOfficeMap = new Map<string, RdOfficeEntry>(
+  RD_OFFICES_LIST.map((r) => [r.rdCode, r]),
 );
 
 export function getRocsForStateUt(

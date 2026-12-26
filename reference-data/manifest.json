@@ -16,30 +16,41 @@
     },
     {
       "path": "classifications/company-classifications.json",
-      "recordCount": 11,
-      "sha256": "36eb2a3264a2227a7dc15b71b7bde285ff3e7bfe55407c811b78da8162ba7e3d",
+      "recordCount": 12,
+      "sha256": "5a1a2426158bc716ca90b10caa64be33c73a691222412ce419113c0224717d58",
       "verificationSummary": {
         "verified": 7,
         "partially_verified": 2,
-        "unverified": 2,
+        "unverified": 3,
         "deprecated": 0
       }
     },
     {
       "path": "jurisdictions/cin-jurisdiction-tokens.json",
-      "recordCount": 39,
-      "sha256": "92b80e0edfb70c912d6833968654269fa903d53bf2d5bb83aaf2c419d422b197",
+      "recordCount": 47,
+      "sha256": "69bc599d06e23f82235edd579b5026d1fe0eb728ab163615f63c3e03f43ae90c",
       "verificationSummary": {
-        "verified": 24,
-        "partially_verified": 14,
-        "unverified": 1,
+        "verified": 47,
+        "partially_verified": 0,
+        "unverified": 0,
+        "deprecated": 0
+      }
+    },
+    {
+      "path": "jurisdictions/rd-offices.json",
+      "recordCount": 10,
+      "sha256": "a3c8041ffe11cbba85dd2577c5ef62df873981d2bdbf096ac9cbd0a6da00570f",
+      "verificationSummary": {
+        "verified": 9,
+        "partially_verified": 1,
+        "unverified": 0,
         "deprecated": 0
       }
     },
     {
       "path": "jurisdictions/roc-jurisdiction-map.json",
-      "recordCount": 37,
-      "sha256": "e434b7d9733e75925ec9ae00000d788f583112222d72146ced858a43857e60e5",
+      "recordCount": 43,
+      "sha256": "6baa5367b24622ab4b7cee0af6b2cc8a075fe1db1d99c0e03b72bf6c79220a2c",
       "verificationSummary": {
         "verified": 0,
         "partially_verified": 0,
@@ -49,11 +60,11 @@
     },
     {
       "path": "jurisdictions/roc-offices.json",
-      "recordCount": 25,
-      "sha256": "4151777e7578ab48825e964e3afe6e018c22e8e5063088568081b5254823079c",
+      "recordCount": 31,
+      "sha256": "7d984bc7469775e26571132549406a54e45a7c9f37875a2110e63ecb76a9d28e",
       "verificationSummary": {
-        "verified": 0,
-        "partially_verified": 25,
+        "verified": 31,
+        "partially_verified": 0,
         "unverified": 0,
         "deprecated": 0
       }

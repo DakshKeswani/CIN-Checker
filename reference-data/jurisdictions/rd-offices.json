@@ -1,0 +1,102 @@
+[
+  {
+    "rdCode": "RD-NR1",
+    "region": "Northern Region Directorate 1",
+    "location": "RD-Delhi",
+    "rocCodes": ["DL", "DC", "UP", "UW"],
+    "contact": "011-24366038 / 011-24368261",
+    "email": "rd.north@mca.gov.in",
+    "address": "B-2 Wing, 2nd floor, Pt. Deendayal Antyodaya Bhawan, CGO Complex, New Delhi - 110003",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rdCode": "RD-NR2",
+    "region": "Northern Region Directorate 2",
+    "location": "RD-Chandigarh",
+    "rocCodes": ["HR", "SH", "DD", "JK", "CH"],
+    "contact": null,
+    "email": "rd.chd@mca.gov.in",
+    "address": "3rd Floor, Corporate Bhawan, Plot No.4-B, Sector-27B, PIN-160019, Chandigarh",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rdCode": "RD-NWR",
+    "region": "North-Western Region Directorate",
+    "location": "RD-Ahmedabad",
+    "rocCodes": ["JP", "AD", "GL"],
+    "contact": "079-27498728 / 27438371",
+    "email": "rd.northwest@mca.gov.in",
+    "address": "ROC Bhavan, Opp Rupal Park Society, Behind Ankur Bus Stop, Naranpura, Ahmedabad-380013, Gujarat",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rdCode": "RD-WR1",
+    "region": "Western Region Directorate 1",
+    "location": "RD-Mumbai",
+    "rocCodes": ["MH", "GA"],
+    "contact": "022-22817259 / 22811493",
+    "email": "rd.west@mca.gov.in",
+    "address": "Everest, 5th Floor, 100 Marine Drive, Mumbai-400002, Maharashtra",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rdCode": "RD-WR2",
+    "region": "Western Region Directorate 2",
+    "location": "RD-Navi Mumbai",
+    "rocCodes": ["PU", "MR", "ME"],
+    "contact": null,
+    "email": "rd.west2@mca.gov.in",
+    "address": "Everest, 5th Floor, 100 Marine Drive, Mumbai-400002, Maharashtra",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rdCode": "RD-SR",
+    "region": "Southern Region Directorate",
+    "location": "RD-Chennai",
+    "rocCodes": ["CN", "PC", "CB"],
+    "contact": "044-28271737 (Direct), 044-28276682/85, 044-28280436",
+    "email": "rd.south@mca.gov.in",
+    "address": null,
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "partially_verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z", "notes": "Source spreadsheet pasted Kolkata (Eastern Region) address for RD-Chennai; omitted here until verified. Source also lists 'ROC Andaman', covered under ROC Chennai (CN)." }
+  },
+  {
+    "rdCode": "RD-SWR",
+    "region": "South-Western Region Directorate",
+    "location": "RD-Bangalore",
+    "rocCodes": ["BL", "EK"],
+    "contact": null,
+    "email": "rd.swr@mca.gov.in",
+    "address": "E' Wing, 2nd Floor, Kendriya Sadana, Koramangala, Bengaluru-560034, Karnataka",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rdCode": "RD-ER",
+    "region": "Eastern Region Directorate",
+    "location": "RD-Kolkata",
+    "rocCodes": ["WB", "WR", "PT", "RN"],
+    "contact": "033-22870383 / 22870958",
+    "email": "rd.east@mca.gov.in",
+    "address": "Office of the Regional Director (Eastern Region), Corporate Bhawan, 6th Floor, Plot No.IIIF/16, AA-IIIF Rajarhat, New Town, Akandakeshari, Kolkata-700135",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rdCode": "RD-NER",
+    "region": "Northeastern Region Directorate",
+    "location": "RD-Guwahati",
+    "rocCodes": ["GH"],
+    "contact": "0361-2974432 / 2974433, fax 0364-2222519",
+    "email": "rd.northeast@mca.gov.in",
+    "address": "1st Floor, BSNL Bhawan, Pan Bazar, Guwahati-781001",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  },
+  {
+    "rdCode": "RD-SER",
+    "region": "Southeastern Region Directorate",
+    "location": "RD-Hyderabad",
+    "rocCodes": ["VW", "HD", "BP", "CT"],
+    "contact": "040-29804127",
+    "email": "rd.ser@mca.gov.in",
+    "address": "3rd Floor, Corporate Bhawan, Bandlaguda, Nagole, Tattiannaram Village, Hayat Nagar Mandal, Ranga Reddy District, Hyderabad-500068, Telangana",
+    "provenance": { "sourceId": "MCA-ROC-DIR", "sourceDate": null, "verificationStatus": "verified", "verifiedBy": "user-provided-mapping", "verifiedAt": "2026-12-26T00:00:00Z" }
+  }
+]
